@@ -5,21 +5,21 @@
 * Resin types (เรซิ่นแต่ละประเภท)
 
 
-### Vicosity and Hardnesss (ความหนืด และ ความแข็งแรง)
+## Vicosity and Hardnesss (ความหนืด และ ความแข็งแรง)
 ก่อน 
 
-### Pot life and cure time (เวลาในการเซ็ทตัว และ แข็งตัว)
+## Pot life and cure time (เวลาในการเซ็ทตัว และ แข็งตัว)
 Pot life และ cure time สองสิ่งนี่เป็นสิ่งที่ต้องรู้ก่อนจะเลือกซื้อ 
 
 
 เรซิ่นมีหลายประเภทและคุณสมบัติแตกต่างกันไป แต่ก็จะมีหลักๆอยู่ 3 ประเภท เช่น Polyurathane resin, Polyester resin และ Epoxy
 
-### Polyurathane resin 
+## Polyurathane resin 
 Polyurathane เป็นเรซิ่นที่นิยมทำมาใช้ในการทำ multishots มากที่สุด เป็นที่นิยมในต่างประเทศ. เรซิ่นประเภทนี้มีหลากหลายแบรนด์และมีคุณสมบัติแตกต่างกันไป ควรเลือกใช้เรซิ่นที่เหมาะสมกับงาน
 
-### Polyester resin
+## Polyester resin
 
-### Epoxy
+## Epoxy
 Epoxy มีความใส นิยมทำมาทำคียแคปที่มีควางโปร่งแสง เหมาะสำหรบคีย์แคปใสๆและมีโมเดลเล็กๆข้างใน. Epoxy นิยมนำมาใช้ในคีย์แคปที่ใช้เทคนิค Petri
 
 
