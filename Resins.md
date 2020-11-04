@@ -1,5 +1,6 @@
-เรซิ่นมีหลายประเภทและคุณสมบัติแตกต่างกันไป แต่ก็จะมีหลักๆอยู่ 3 ประเภท
+เรซิ่นมีหลายประเภทและคุณสมบัติแตกต่างกันไป แต่ก็จะมีหลักๆอยู่ 3 ประเภท เช่น Polyurathane resin, Polyester resin และ Epoxy
 
-1. Polyurathane resin
-2. Polyester resin
-3. Epoxy
+
+## Polyurathane resin 
+## Polyester resin
+## Epoxy
