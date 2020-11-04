@@ -1,5 +1,6 @@
 ### Zbutt: https://bit.ly/3mLngk2
 อุปกรณ์ในการทำพิมพ์ครบครัน สามรถทำ Production ready ได้เลย
+![zbutt mold-system](https://cdn.shopify.com/s/files/1/0031/2462/5478/products/IMG_0967_1024x1024.jpg?v=1594487285)
 
 ตัวอย่างการใช้: https://youtu.be/rdlRWE1EYJ4
 
@@ -17,6 +18,7 @@
 
 ### L2K: https://bit.ly/3eqlJge
 เจ้านี้อุปกรณไม่ซับซ้อน มีเพียง Stem cavity (ชิ้นส่วนไว้ทำ Stem)
+![L2K adapter](https://i.ytimg.com/vi/0eltmmHjUCA/maxresdefault.jpg)
 
 ตัวอย่างการใช้: https://youtu.be/0eltmmHjUCA
 
@@ -33,6 +35,7 @@
 
 ### Synth 3.1: https://bit.ly/3oWPbzp
 Molding system ไฮโซ เป็น CNC aluminum แข็งแรงทนทาน
+![Synth 3.1 Mold system](https://cdn.shopify.com/s/files/1/0218/4886/products/IMG-0296-2_1024x1024.jpg?v=1540762084)
 
 ตัวอย่างการใช้: https://youtu.be/_MD0baOS5p0
 
