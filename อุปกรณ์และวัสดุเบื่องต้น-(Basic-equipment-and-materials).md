@@ -1,11 +1,12 @@
 ## การปั้น (SCULPTING)
-* ฐานปั้น (Sculpting base)
-- ทำเองหรือ สามารถใช้ sculpting base ของ Zbutt https://bit.ly/3oY8uZi
-อุปกรณ์ปั้น (Sculpting Tools)
-- อุปกรณ์พื้นฐาน https://bit.ly/34VslQB,
-- พุ่กันหัวซิลิโคน https://bit.ly/2TScVXb
-ดินปั้น (Sculpting Clay)
-- ดินปั้น Polymer: https://bit.ly/34Whxlq
+### ฐานปั้น (Sculpting base)
+  ทำเองหรือ สามารถใช้ sculpting base ของ Zbutt https://bit.ly/3oY8uZi
+
+### อุปกรณ์ปั้น (Sculpting Tools)
+   - อุปกรณ์ปั้นพื้นฐาน https://bit.ly/34VslQB,
+   - พุ่กันหัวซิลิโคน https://bit.ly/2TScVXb
+### ดินปั้น (Sculpting Clay)
+   - ดินปั้น Polymer: https://bit.ly/34Whxlq
 
 ## อุปกรณ์ทำพิมพ์ (MOLD SYSTEM)
 1. **Zbutt**: https://bit.ly/3mLngk2
