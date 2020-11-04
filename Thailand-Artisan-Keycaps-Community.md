@@ -1,6 +1,14 @@
-* [Mold systems (ระบบแม่พิมพ์)](https://github.com/natkli/thailand-artisan-keycaps-community/wiki/Mold-Systems)
-* [Sculpting tools and clays (การปั้น)](https://github.com/natkli/thailand-artisan-keycaps-community/wiki/Sculpting-tools-and-clays)
+## Basics knowledge (สิ่งควรรู้ก่อนเริ่ม)
+* [Mold systems (อุปกรช่วยสำหรับทำพิมพ์)](https://github.com/natkli/thailand-artisan-keycaps-community/wiki/Mold-Systems)
+* [Sculpting tools and clays (งานปั้น)](https://github.com/natkli/thailand-artisan-keycaps-community/wiki/Sculpting-tools-and-clays)
 * Resins (เรซิ่น)
 * Silicone (ซิลิโคน)
 * Casting (หล่อคีย์แคป)
 * Casting techniques and effects (เทคนิคและเอฟเฟคส์ ต่างๆ)
+
+
+## Artisan keycaps categories (ประเภทของ artisan keycaps)
+* Sculpting and resin casting (ปั่นมือและขึ้นแคปด้วยเรซิ่น)
+* Resin printing (ปริ้นด้วยเครื่องปริ้นเรซิ่น)
+* Wood (แคปที่ทำด้วยไม้)
+* Aluminium 
