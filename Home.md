@@ -1,7 +1,7 @@
 ## Basics knowledge (สิ่งควรรู้ก่อนเริ่ม)
 * [Mold systems (อุปกรช่วยทำพิมพ์)](https://github.com/natkli/thailand-artisan-keycaps-community/wiki/Mold-Systems)
 * [Sculpting tools and clays (อุปกรณ์ปั้น และดินปั้น)](https://github.com/natkli/thailand-artisan-keycaps-community/wiki/Sculpting-tools-and-clays)
-* Resins (เรซิ่น)
+* [Resins (เรซิ่น)](https://github.com/natkli/TAKC/wiki/Resins)
 * Silicone (ซิลิโคน)
 * Casting (หล่อคีย์แคป)
 * Casting techniques and effects (เทคนิคและเอฟเฟคส์ ต่างๆ)
