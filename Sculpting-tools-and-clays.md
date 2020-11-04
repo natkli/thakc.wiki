@@ -2,7 +2,8 @@
 
 **อุปกรณ์ปั้น (Sculpting Tools)**
 * อุปกรณ์ปั้นพื้นฐาน https://bit.ly/34VslQB,
-*พุ่กันหัวซิลิโคน https://bit.ly/2TScVXb
+* พุ่กันหัวซิลิโคน https://bit.ly/2TScVXb, เหมาะสำหรับทำให้พื่นผิวเรียบ
 
 **ดินปั้น (Sculpting Clay)**
-* ดินปั้น Polymer: https://bit.ly/34Whxlq
+* ดินปั้น Polymer: https://bit.ly/34Whxlq,  **คุณสมบัติ**: ยืนหยุ่นในการปั้น, ไม่แห้ง ไม่แตก สามารถอบในเตาอบให้แข็งแรง
+ 
