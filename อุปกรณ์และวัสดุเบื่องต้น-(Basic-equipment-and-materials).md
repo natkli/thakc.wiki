@@ -1,4 +1,4 @@
-# การปั้น (SCULPTING)
+## การปั้น (SCULPTING)
 ฐานปั้น (Sculpting base)
 - ทำเองหรือ สามารถใช้ sculpting base ของ Zbutt https://bit.ly/3oY8uZi
 อุปกรณ์ปั้น (Sculpting Tools)
@@ -7,8 +7,8 @@
 ดินปั้น (Sculpting Clay)
 - ดินปั้น Polymer: https://bit.ly/34Whxlq
 
-# อุปกรณ์ทำพิมพ์ (MOLD SYSTEM)
-Zbutt: https://bit.ly/3mLngk2
+## อุปกรณ์ทำพิมพ์ (MOLD SYSTEM)
+1. Zbutt: https://bit.ly/3mLngk2
 อุปกรณ์ในการทำพิมพ์ครบครัน สามรถทำ Production ready ได้เลย
 
 ตัวอย่างการใช้: https://youtu.be/rdlRWE1EYJ4
@@ -21,7 +21,9 @@ Zbutt: https://bit.ly/3mLngk2
 
 ข้อเสีย:
 - เซ็ท Pro ราคาค่อยข้างแพง (แต่คุ้มแน่นอน)
-L2K: https://bit.ly/3eqlJge
+
+
+2. L2K: https://bit.ly/3eqlJge
 เจ้านี้อุปกรณไม่ซับซ้อน มีเพียง Stem cavity (ชิ้นส่วนไว้ทำ Stem)
 
 ตัวอย่างการใช้: https://youtu.be/0eltmmHjUCA
@@ -34,7 +36,9 @@ L2K: https://bit.ly/3eqlJge
 
 ข้อเสีย:
 - ค่าส่งแพง
-Synth 3.1: https://bit.ly/3oWPbzp
+
+
+3. Synth 3.1: https://bit.ly/3oWPbzp
 Molding system ไฮโซ เป็น CNC aluminum แข็งแรงทนทาน
 
 ตัวอย่างการใช้: https://youtu.be/_MD0baOS5p0
