@@ -1,4 +1,3 @@
-## การปั้น (SCULPTING)
 **ฐานปั้น (Sculpting base)**
   ทำเองหรือ สามารถใช้ sculpting base ของ Zbutt https://bit.ly/3oY8uZi
 
