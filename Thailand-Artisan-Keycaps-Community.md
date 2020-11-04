@@ -1,8 +1,8 @@
-* Mold systems [Mold systems](https://github.com/natkli/thailand-artisan-keycaps-community/wiki/Mold-Systems)
+* Mold systems [Mold systems (ระบบแม่พิมพ์)](https://github.com/natkli/thailand-artisan-keycaps-community/wiki/Mold-Systems)
 
-* Sculpting tools and clays[Sculpting tools and clays](https://github.com/natkli/thailand-artisan-keycaps-community/wiki/Sculpting-tools-and-clays)
+* Sculpting [Sculpting tools and clays (การปั้น)](https://github.com/natkli/thailand-artisan-keycaps-community/wiki/Sculpting-tools-and-clays)
 
-* Resin
-* Silicon 
-* Casting
-* Casting technique
+* Resins (เรซิ่น)
+* Silicone (ซิลิโคน)
+* Casting (หล่อคีย์แคป)
+* Casting techniques and effects (เทคนิคและเอฟเฟคส์ ต่างๆ)
