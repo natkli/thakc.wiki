@@ -8,7 +8,7 @@
 
 
 ## Artisan keycaps categories (ประเภทของ artisan keycaps)
-* Sculpting and resin casting (ปั่นมือและขึ้นแคปด้วยเรซิ่น)
-* Resin printing (ปริ้นด้วยเครื่องปริ้นเรซิ่น)
+* Sculpting and resin casting (ปั่นมือ, ขึ้นแคปด้วยเรซิ่น)
+* Resin printing (ปริ้นแคปด้วยเครื่องปริ้นเรซิ่น)
 * Wood (แคปที่ทำด้วยไม้)
-* Aluminium 
+* Aluminium (แคปด้วยอลูมิเนียม)
