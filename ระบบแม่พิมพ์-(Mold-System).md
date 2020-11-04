@@ -1,4 +1,3 @@
-## อุปกรณ์ทำพิมพ์ (MOLD SYSTEM)
 ### Zbutt: https://bit.ly/3mLngk2
 อุปกรณ์ในการทำพิมพ์ครบครัน สามรถทำ Production ready ได้เลย
 
