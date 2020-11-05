@@ -13,6 +13,9 @@
 * Petri Effect 
 * Swirl Effect
 
+## Common problems (ปัญหาที่พบเจอบ่อย)
+* Bubbles (ฟองอากาศ)
+
 ## Artisan keycaps categories (ประเภทของ artisan keycaps)
 * Sculpting and resin casting (ปั่นมือ, ขึ้นแคปด้วยเรซิ่น)
 * Resin printing (ปริ้นแคปด้วยเครื่องปริ้นเรซิ่น)
