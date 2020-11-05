@@ -1,19 +1,49 @@
-รวมลิส Artisan ทั่วโลก
+### รวมลิส Artisan ทั่วโลก
 
 | Artisan   	|  Instagram 	|   Website	|
 |---	|---	|---	|
-| Alpha Keycaps	|https://www.instagram.com/alphakeycaps/   	|https://alphakeycaps.com/   	|
-| Archetype  	|https://www.instagram.com/archetype_mk/   	|https://archetypemade.com/   	|
-|   	|   	|   	|
-|   	|   	|   	|
-|   	|   	|   	|
-|   	|   	|   	|
-|   	|   	|   	|
-|   	|   	|   	|
-|   	|   	|   	|
-|   	|   	|   	|
-|   	|   	|   	|
-|   	|   	|   	|
-|   	|   	|   	|
-|   	|   	|   	|
-|   	|   	|   	|
+| Alpha Keycaps | https://www.instagram.com/alphakeycaps/ | https://alphakeycaps.com/ | 
+| Archetype | https://www.instagram.com/archetype_mk/ | https://archetypemade.com/ | 
+| Artkey Universe | https://www.instagram.com/artkey.universe/ | https://artkeyuniverse.com/ | 
+| Bad Habit Caps | https://www.instagram.com/bad.habit.caps/ |  | 
+| badch4d | https://www.instagram.com/badch4d/ | https://www.badchad.work/ | 
+| Bludgeoned Kaps | https://www.instagram.com/blud_kaps/ |  | 
+| bobkeycaps | https://www.instagram.com/bobkeycaps/ |  | 
+| Boop Caps | https://www.instagram.com/omniclectic/ | http://omniclectic.com/keycaps | 
+| Bro Caps | https://www.instagram.com/bro_caps/ |  | 
+| capsmiths | https://www.instagram.com/capsmiths/ | https://www.capsmiths.com/ | 
+| CozKey | https://www.instagram.com/cozkeycaps/ |  | 
+| cysm | https://www.instagram.com/cysm_caps/ |  | 
+| DCCaps | https://www.instagram.com/dccaps/ |  | 
+| deagcaps | https://www.instagram.com/deagcaps/ |  | 
+| Dwarf Factory | https://www.instagram.com/dwarf.factory/ | https://www.dwarf-factory.com/ | 
+| Gaf Caps | https://www.instagram.com/gaf_caps/ |  | 
+| Goldenstar Keycaps | https://www.instagram.com/goldenstar_keycap/ |  | 
+| Gothcaps | https://www.instagram.com/gothcaps/ |  | 
+| hello__caps | https://www.instagram.com/hello__caps/ |  | 
+| Hotkeys Project | https://www.instagram.com/hotkeysproject/ | https://www.hotkeysproject.com/ | 
+| Jelly Key | https://www.instagram.com/jelly.key/ | https://www.jellykey.com/ | 
+| K3KC | https://www.instagram.com/k3keycap/ | https://www.k3kc.com/ | 
+| Keyforge | https://www.instagram.com/keyforge/ |  | 
+| KeyLabs | https://www.instagram.com/keylabskeycaps/ | https://keylabs.gg/ | 
+| Latrialum | https://www.instagram.com/latrialum/ |  | 
+| LikeyCap (TH) | https://www.instagram.com/likey.cap/ | https://www.facebook.com/LikeyCap-102497608068369/ | 
+| Lividity Caps | https://www.instagram.com/lividitycaps/ |  | 
+| Majestic Key | https://www.instagram.com/majestic.key/ | https://www.facebook.com/MajesticKey/ | 
+| Melon Keys | https://www.instagram.com/melonkeys.keycaps/ | https://www.melonkeys.com/ | 
+| Monstera Keycaps | https://www.instagram.com/monsterakeycaps/ |  | 
+| nightcaps | https://www.instagram.com/nightcaps.keycaps/ |  | 
+| NorseKey (TH) |  | https://www.facebook.com/NorseKey | 
+| NZ Caps | https://www.instagram.com/nz_caps | https://www.nzcaps.com/ | 
+| PlayDD (TH) | https://www.instagram.com/playddkeycaps/ | https://www.facebook.com/PLAYDDkeycaps/ | 
+| PrimeCaps | https://www.instagram.com/prime_caps/ | https://primecaps.ca/ | 
+| Project Key | https://www.instagram.com/projectkey.hk/ |  | 
+| Skull Keycaps | https://www.instagram.com/skull.keycaps/ |  | 
+| Sludgekidd | https://www.instagram.com/sludgekidd/ | https://sludgekidd.bigcartel.com/ | 
+| Sodie Caps | https://www.instagram.com/sodiecaps/ | https://www.sodiecaps.com/ | 
+| Somkoi Keycap (TH) | https://www.instagram.com/somkoikeycaps/ | https://www.facebook.com/SomkoiKeycaps/ | 
+| Suited Up Keycaps | https://www.instagram.com/suitedupsuitedup/ | https://suitedupkeycaps.com/ | 
+| TimeCapsule-Keycaps (TH) |  | https://www.facebook.com/TimeCapsule-Keycaps-100139691819247/ | 
+| tinymakesthings | https://www.instagram.com/tinymakesthings/ |  | 
+| UriKey | https://www.instagram.com/k.urikey/ |  | 
+| Zappycappys | https://www.instagram.com/zappycappys/ | https://linktr.ee/Zappycobra | 
