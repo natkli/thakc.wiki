@@ -29,6 +29,6 @@
 * Aluminium (แคปด้วยอลูมิเนียม)
 
 ## Artisan Keycap Makers (รวมลิสนักปั้น Artisan จากทั่วโลก)
-* Thai Artisan Makers (นักปั้นสัญชาติไทย)
-* Artisan Makers around the world (นักปั้นจากทั้วโลก)
+* [Thai Artisan Makers (นักปั้นสัญชาติไทย)](https://github.com/natkli/thakc/wiki/Artisan-Keycap-Makers#thai-artisan-makers)
+* [Artisan Makers around the world (นักปั้นจากทั้วโลก)](https://github.com/natkli/thakc/wiki/Artisan-Keycap-Makers#%E0%B8%A3%E0%B8%A7%E0%B8%A1%E0%B8%A5%E0%B8%B4%E0%B8%AA-artisan-%E0%B8%97%E0%B8%B1%E0%B9%88%E0%B8%A7%E0%B9%82%E0%B8%A5%E0%B8%81)
 * (เชิญเสพย์และล้มละลายครับ)
