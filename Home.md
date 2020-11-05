@@ -7,7 +7,7 @@
 * Casting techniques and effects (เทคนิคและเอฟเฟคส์ ต่างๆ)
 
 ## How to (ขั้นตอน)
-* Casting with readymade mold (ขึ้นแคปด้วยพิมพ์สำเร็จรูป)
+* Casting with pre-made mold (ขึ้นแคปด้วยพิมพ์สำเร็จรูป)
 * Make a mold (ทำพิมพ์)
 * Multishots casting
 * Petri Effect 
