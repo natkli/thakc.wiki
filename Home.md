@@ -27,3 +27,8 @@
 * Resin printing (ปริ้นแคปด้วยเครื่องปริ้นเรซิ่น)
 * Wood (แคปที่ทำด้วยไม้)
 * Aluminium (แคปด้วยอลูมิเนียม)
+
+## Artisan Keycap Makers (รวมลิสนักปั้น Artisan จากทั่วโลก)
+* Thai Artisan Makers (นักปั้นสัญชาติไทย)
+* Artisan Makers around the world (นักปั้นจากทั้วโลก)
+* (เชิญเสพย์และล้มละลายครับ)
