@@ -1,3 +1,14 @@
+### Thai Artisan Makers
+
+| Artisan   	|  Instagram 	|   Website	|
+|---	|---	|---	|
+| LikeyCap (TH) | https://www.instagram.com/likey.cap/ | https://www.facebook.com/LikeyCap-102497608068369/ | 
+| Majestic Key | https://www.instagram.com/majestic.key/ | https://www.facebook.com/MajesticKey/ | 
+| NorseKey (TH) |  | https://www.facebook.com/NorseKey | 
+| PlayDD (TH) | https://www.instagram.com/playddkeycaps/ | https://www.facebook.com/PLAYDDkeycaps/ | 
+| Somkoi Keycap (TH) | https://www.instagram.com/somkoikeycaps/ | https://www.facebook.com/SomkoiKeycaps/ | 
+| TimeCapsule-Keycaps (TH) |  | https://www.facebook.com/TimeCapsule-Keycaps-100139691819247/ | 
+
 ### รวมลิส Artisan ทั่วโลก
 
 | Artisan   	|  Instagram 	|   Website	|
@@ -41,13 +52,3 @@
 | tinymakesthings | https://www.instagram.com/tinymakesthings/ |  | 
 | UriKey | https://www.instagram.com/k.urikey/ |  | 
 | Zappycappys | https://www.instagram.com/zappycappys/ | https://linktr.ee/Zappycobra | 
-
-### Thai Artisan Makers
-| Artisan   	|  Instagram 	|   Website	|
-|---	|---	|---	|
-| LikeyCap (TH) | https://www.instagram.com/likey.cap/ | https://www.facebook.com/LikeyCap-102497608068369/ | 
-| Majestic Key | https://www.instagram.com/majestic.key/ | https://www.facebook.com/MajesticKey/ | 
-| NorseKey (TH) |  | https://www.facebook.com/NorseKey | 
-| PlayDD (TH) | https://www.instagram.com/playddkeycaps/ | https://www.facebook.com/PLAYDDkeycaps/ | 
-| Somkoi Keycap (TH) | https://www.instagram.com/somkoikeycaps/ | https://www.facebook.com/SomkoiKeycaps/ | 
-| TimeCapsule-Keycaps (TH) |  | https://www.facebook.com/TimeCapsule-Keycaps-100139691819247/ | 
