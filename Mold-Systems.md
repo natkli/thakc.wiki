@@ -21,7 +21,7 @@
 เจ้านี้อุปกรณไม่ซับซ้อน มีเพียง Stem cavity (ชิ้นส่วนไว้ทำ Stem)
 ![L2K adapter](https://i.ytimg.com/vi/0eltmmHjUCA/maxresdefault.jpg)
 
-ตัวอย่างการใช้: https://youtu.be/93rkBbT-pOI
+ตัวอย่างการใช้: https://youtu.be/0eltmmHjUCA
 
 **ข้อดี**:
 - อุปกร์ไม่มีความซัพซ้อน ใช้ง่าย เพียงแค่ L2K adapter กับ Lego สักหนึ่งเซ็ทก็เพียงพอ
