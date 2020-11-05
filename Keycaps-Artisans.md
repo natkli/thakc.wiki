@@ -27,23 +27,27 @@
 | Keyforge | https://www.instagram.com/keyforge/ |  | 
 | KeyLabs | https://www.instagram.com/keylabskeycaps/ | https://keylabs.gg/ | 
 | Latrialum | https://www.instagram.com/latrialum/ |  | 
-| LikeyCap (TH) | https://www.instagram.com/likey.cap/ | https://www.facebook.com/LikeyCap-102497608068369/ | 
 | Lividity Caps | https://www.instagram.com/lividitycaps/ |  | 
-| Majestic Key | https://www.instagram.com/majestic.key/ | https://www.facebook.com/MajesticKey/ | 
 | Melon Keys | https://www.instagram.com/melonkeys.keycaps/ | https://www.melonkeys.com/ | 
 | Monstera Keycaps | https://www.instagram.com/monsterakeycaps/ |  | 
 | nightcaps | https://www.instagram.com/nightcaps.keycaps/ |  | 
-| NorseKey (TH) |  | https://www.facebook.com/NorseKey | 
 | NZ Caps | https://www.instagram.com/nz_caps | https://www.nzcaps.com/ | 
-| PlayDD (TH) | https://www.instagram.com/playddkeycaps/ | https://www.facebook.com/PLAYDDkeycaps/ | 
 | PrimeCaps | https://www.instagram.com/prime_caps/ | https://primecaps.ca/ | 
 | Project Key | https://www.instagram.com/projectkey.hk/ |  | 
 | Skull Keycaps | https://www.instagram.com/skull.keycaps/ |  | 
 | Sludgekidd | https://www.instagram.com/sludgekidd/ | https://sludgekidd.bigcartel.com/ | 
 | Sodie Caps | https://www.instagram.com/sodiecaps/ | https://www.sodiecaps.com/ | 
-| Somkoi Keycap (TH) | https://www.instagram.com/somkoikeycaps/ | https://www.facebook.com/SomkoiKeycaps/ | 
 | Suited Up Keycaps | https://www.instagram.com/suitedupsuitedup/ | https://suitedupkeycaps.com/ | 
-| TimeCapsule-Keycaps (TH) |  | https://www.facebook.com/TimeCapsule-Keycaps-100139691819247/ | 
 | tinymakesthings | https://www.instagram.com/tinymakesthings/ |  | 
 | UriKey | https://www.instagram.com/k.urikey/ |  | 
 | Zappycappys | https://www.instagram.com/zappycappys/ | https://linktr.ee/Zappycobra | 
+
+### Thai Artisan Makers
+| Artisan   	|  Instagram 	|   Website	|
+|---	|---	|---	|
+| LikeyCap (TH) | https://www.instagram.com/likey.cap/ | https://www.facebook.com/LikeyCap-102497608068369/ | 
+| Majestic Key | https://www.instagram.com/majestic.key/ | https://www.facebook.com/MajesticKey/ | 
+| NorseKey (TH) |  | https://www.facebook.com/NorseKey | 
+| PlayDD (TH) | https://www.instagram.com/playddkeycaps/ | https://www.facebook.com/PLAYDDkeycaps/ | 
+| Somkoi Keycap (TH) | https://www.instagram.com/somkoikeycaps/ | https://www.facebook.com/SomkoiKeycaps/ | 
+| TimeCapsule-Keycaps (TH) |  | https://www.facebook.com/TimeCapsule-Keycaps-100139691819247/ | 
