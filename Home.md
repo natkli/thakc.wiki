@@ -6,6 +6,12 @@
 * Casting (หล่อคีย์แคป)
 * Casting techniques and effects (เทคนิคและเอฟเฟคส์ ต่างๆ)
 
+## How to
+* Casting with readymade mold (ขึ้นแคปด้วยพิมพ์สำเร็จรูป)
+* Make a mold (ทำพิมพ์)
+* Multishots casting
+* Petri Effect 
+* Swirl Effect
 
 ## Artisan keycaps categories (ประเภทของ artisan keycaps)
 * Sculpting and resin casting (ปั่นมือ, ขึ้นแคปด้วยเรซิ่น)
