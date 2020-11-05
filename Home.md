@@ -13,6 +13,12 @@
 * Petri Effect 
 * Swirl Effect
 
+## Shopping list (รายการช้อปปิ้ง)
+* Pre-made mold (โมลสำเร็จ)
+* Resin
+* Silicon
+
+
 ## Common problems (ปัญหาที่พบเจอบ่อย)
 * Bubbles (ฟองอากาศ)
 
