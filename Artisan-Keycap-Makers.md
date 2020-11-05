@@ -3,8 +3,8 @@
 | Artisan   	|  Instagram / Website 	|   Image	|
 |---	|---	|---	|
 | LikeyCap | https://www.instagram.com/likey.cap/ | ![](https://scontent-lax3-1.cdninstagram.com/v/t51.2885-15/sh0.08/e35/s640x640/107956652_646266436235465_1176757775394035819_n.jpg?_nc_ht=scontent-lax3-1.cdninstagram.com&_nc_cat=105&_nc_ohc=TeGH7odBjXkAX9aoclN&_nc_tp=24&oh=17424b4b61af36bddf73d49714dfa74e&oe=5FCF6147) |
-| Majestic Key | https://www.instagram.com/majestic.key/ | ![](https://scontent-lax3-1.xx.fbcdn.net/v/t1.0-9/120871496_130147502167452_1303199391237154142_o.jpg?_nc_cat=105&ccb=2&_nc_sid=e3f864&_nc_eui2=AeHshCrWoB6Bw4xapdM3h68ajxGgNcyy3LCPEaA1zLLcsGZycssIbF8zb76XZbK1TOo&_nc_ohc=AXP5kn-McIsAX_FNuvo&_nc_ht=scontent-lax3-1.xx&oh=6aab86160999bc276e6733e93a8670a9&oe=5FCA2730) | 
-| NorseKey | https://www.facebook.com/NorseKey | ![]( | 
+| Majestic Key | https://www.instagram.com/majestic.key/ | ![](https://scontent-lax3-1.cdninstagram.com/v/t51.2885-15/sh0.08/e35/s750x750/26276647_162170047739005_4863340758029041664_n.jpg?_nc_ht=scontent-lax3-1.cdninstagram.com&_nc_cat=101&_nc_ohc=MUxI5sWICdMAX_Jf1e0&_nc_tp=24&oh=218118fb9e4253db4093bbc2bc383817&oe=5FCD7F2B) | 
+| NorseKey | https://www.facebook.com/NorseKey | ![](https://scontent-lax3-1.xx.fbcdn.net/v/t1.0-9/120871496_130147502167452_1303199391237154142_o.jpg?_nc_cat=105&ccb=2&_nc_sid=e3f864&_nc_eui2=AeHshCrWoB6Bw4xapdM3h68ajxGgNcyy3LCPEaA1zLLcsGZycssIbF8zb76XZbK1TOo&_nc_ohc=AXP5kn-McIsAX_FNuvo&_nc_ht=scontent-lax3-1.xx&oh=6aab86160999bc276e6733e93a8670a9&oe=5FCA2730 | 
 | PlayDD | https://www.instagram.com/playddkeycaps/ | ![]( | 
 | Somkoi Keycap | https://www.instagram.com/somkoikeycaps/ | ![]( | 
 | TimeCapsule-Keycaps | https://www.facebook.com/TimeCapsule-Keycaps-100139691819247/ | ![]( | 
