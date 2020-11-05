@@ -6,7 +6,7 @@
 * Casting (หล่อคีย์แคป)
 * Casting techniques and effects (เทคนิคและเอฟเฟคส์ ต่างๆ)
 
-## How to
+## How to (ขั้นตอน)
 * Casting with readymade mold (ขึ้นแคปด้วยพิมพ์สำเร็จรูป)
 * Make a mold (ทำพิมพ์)
 * Multishots casting
