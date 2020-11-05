@@ -1,8 +1,8 @@
 ### Thai Artisan Makers
 
-| Artisan   	|  Instagram 	|   Website	|   Image	|
-|---	|---	|---	|---	|
-| LikeyCap (TH) | https://www.instagram.com/likey.cap/ | https://www.facebook.com/LikeyCap-102497608068369/ | ![](https://scontent-lax3-1.cdninstagram.com/v/t51.2885-15/sh0.08/e35/s640x640/107956652_646266436235465_1176757775394035819_n.jpg?_nc_ht=scontent-lax3-1.cdninstagram.com&_nc_cat=105&_nc_ohc=TeGH7odBjXkAX9aoclN&_nc_tp=24&oh=17424b4b61af36bddf73d49714dfa74e&oe=5FCF6147)
+| Artisan   	|  Instagram / Website 	|   Image	|
+|---	|---	|---	|
+| LikeyCap (TH) | https://www.instagram.com/likey.cap/ | ![](https://scontent-lax3-1.cdninstagram.com/v/t51.2885-15/sh0.08/e35/s640x640/107956652_646266436235465_1176757775394035819_n.jpg?_nc_ht=scontent-lax3-1.cdninstagram.com&_nc_cat=105&_nc_ohc=TeGH7odBjXkAX9aoclN&_nc_tp=24&oh=17424b4b61af36bddf73d49714dfa74e&oe=5FCF6147) |
 | Majestic Key | https://www.instagram.com/majestic.key/ | https://www.facebook.com/MajesticKey/ | 
 | NorseKey (TH) |  | https://www.facebook.com/NorseKey | 
 | PlayDD (TH) | https://www.instagram.com/playddkeycaps/ | https://www.facebook.com/PLAYDDkeycaps/ | 
