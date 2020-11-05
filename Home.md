@@ -14,7 +14,7 @@
 * Swirl Effect
 
 ## Shopping list (รายการช้อปปิ้ง)
-* Pre-made mold (โมลสำเร็จ)
+* Pre-made mold (โมลสำเร็จ) [Pre-made mold (โมลสำเร็จ) ](https://github.com/natkli/thakc/wiki/Shopping-list:-Pre-made-mold)
 * Resin
 * Silicon
 
