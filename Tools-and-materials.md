@@ -11,3 +11,7 @@
 
 ### ถ้วยผสมเรซิ่น และอุปกรณ์ (Resin cups and tools)
 * เซ็ทถ้วยผสมเรซิ่น: https://bit.ly/2ItYFSh 
+
+### โมลสำเร็จรูป
+* AliExpress: https://bit.ly/3p3SOUu
+* Zbutt: https://bit.ly/34YDss8
