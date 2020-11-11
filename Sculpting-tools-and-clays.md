@@ -6,4 +6,6 @@
 
 ### ดินปั้น (Sculpting Clay)
 * **Polymer Clay** (ดินปั้น Polymer): https://bit.ly/34Whxlq,  มีคุณสมบัติ ให้ดีเทล, ยืดหยุ่น,ไม่แห้ง,ไม่แตก สามารถอบในเตาอบให้แข็งแรง
- 
+
+### ถ้วยผสมเรซิ่น และอุปกรณ์ (Resin cups and tools)
+* เซ็ทถ้วยผสมเรซิ่น: https://bit.ly/2ItYFSh 
