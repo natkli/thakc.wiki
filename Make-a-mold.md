@@ -47,8 +47,7 @@ Tutorial นี้สำหรับซิลิโคน **Mold Star 30**  แ�
 
    <img src="https://i.imgur.com/qJa6eUL.jpg" width="600"><br />
 
-10. นำเข้าในถังฉีดแรงดัน ปิดฝาให้สนิท แล้วก็สูบลมเข้า
+10. นำเข้าในถังฉีดแรงดัน ปิดฝาให้สนิท แล้วปั้มลม
 
-   <img src="https://i.imgur.com/7Ga4QJk.jpg" width="600"><br />
-
+    <img src="https://i.imgur.com/7Ga4QJk.jpg" width="600"><br />
 
