@@ -29,7 +29,7 @@ Tutorial นี้สำหรับซิลิโคน **Mold Star 30**  แ�
    <img src="https://i.imgur.com/2VkM9bA.jpg" width="600"><br />
 
 
-6. เทซิลิโคนลงใน container ให้เกือบท่วมขา stem cavity และไม่ควรเทซิลิโคนน้อยจนเกินไป
+6. เทซิลิโคนลงใน container ให้เกือบท่วมขา stem cavity และไม่ควรเทซิลิโคนน้อยจนเกินไป และเทซิลิโคนที่เหลือลงในอีกช่อง
 
    <img src="https://i.imgur.com/cgFmhPF.jpg" width="600"><br />
 
