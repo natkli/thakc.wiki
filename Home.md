@@ -8,7 +8,7 @@
 
 ## How to (ขั้นตอน)
 * Casting with pre-made mold (ขึ้นแคปด้วยพิมพ์สำเร็จรูป)
-* Make a mold (ทำพิมพ์)
+* [Make a mold (ทำพิมพ์)](https://github.com/natkli/thakc/wiki/Mold-making)
 * Multishots casting
 * Petri Effect 
 * Swirl Effect
