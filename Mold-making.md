@@ -3,7 +3,7 @@ Tutorial นี้สำหรับซิลิโคน **Mold Star 30**  แ�
 
 ## อุปกรณ์
 
-<img src="https://i.imgur.com/ujsAVFP.png" width="600"><br />
+<img src="https://i.imgur.com/CP8nbEN.png" width="600"><br />
 
 
 ## ขั้นตอน
