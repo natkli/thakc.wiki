@@ -1,5 +1,5 @@
 # วิธีทำ Mold ด้วย Z-butt mold system
-Tutorial นี้สำหรับซิลิโคน **Mold Star** 30 และ **Z-Butt mold system** เท่านั้น. ซิลิโคน และ mold system อาจจะจำเป็นต้องใช้สัดส่วนและปริมารที่ต่างกัน
+Tutorial นี้สำหรับซิลิโคน **Mold Star 30**  และ **Z-Butt mold system** เท่านั้น. ในกรณีที่ใช้ ซิลิโคน และ mold system อื่นต้องคำนวนสัดส่วนและปริมารที่ต่างกัน
 
 ## อุปกรณ์
 
@@ -47,7 +47,7 @@ Tutorial นี้สำหรับซิลิโคน **Mold Star** 30 แ�
 
    <img src="https://i.imgur.com/qJa6eUL.jpg" width="600"><br />
 
-9. นำเข้าในถังฉีดแรงดัน ปิดฝาให้สนิท แล้วก็สูบลมเข้า
+10. นำเข้าในถังฉีดแรงดัน ปิดฝาให้สนิท แล้วก็สูบลมเข้า
 
    <img src="https://i.imgur.com/7Ga4QJk.jpg" width="600"><br />
 
