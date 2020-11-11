@@ -13,12 +13,6 @@
 * Petri Effect 
 * Swirl Effect
 
-## Shopping list (รายการช้อปปิ้ง)
-* [Pre-made mold (โมลสำเร็จ) ](https://github.com/natkli/thakc/wiki/Shopping-list:-Pre-made-mold)
-* Resin
-* Silicon
-
-
 ## Common problems (ปัญหาที่พบเจอบ่อย)
 * Bubbles (ฟองอากาศ)
 
