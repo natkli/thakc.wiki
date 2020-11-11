@@ -15,3 +15,6 @@
 ### โมลสำเร็จรูป
 * AliExpress: https://bit.ly/3p3SOUu
 * Zbutt: https://bit.ly/34YDss8
+
+### ร้านขาย Silicone, Resin, Epoxy
+* https://bit.ly/32xFa2g
