@@ -3,7 +3,6 @@
 * [Tools and materials (วัสดุ อุกรณ์)](https://github.com/natkli/thakc/wiki/Tools-and-materials)
 * [Resins (เรซิ่น)](https://github.com/natkli/TAKC/wiki/Resins)
 * [Silicone (ซิลิโคน)](https://github.com/natkli/thakc/wiki/Silicone)
-* Casting (หล่อคีย์แคป)
 * Casting techniques and effects (เทคนิคและเอฟเฟคส์ ต่างๆ)
 
 ## How to (ขั้นตอน)
