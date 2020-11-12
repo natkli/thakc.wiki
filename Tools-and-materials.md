@@ -17,4 +17,4 @@
 * Zbutt: https://bit.ly/34YDss8
 
 ### ร้านขาย Silicone, Resin, Epoxy
-* https://bit.ly/32xFa2g
+* https://www.resinrungart.com/
