@@ -50,7 +50,7 @@ Tutorial นี้สำหรับซิลิโคน **Mold Star 30**  แ�
 
     <img src="https://i.imgur.com/GnQw9Xo.jpg" width="600"><br />
 
-11. ตัดแต่งรอบนอก ใช้คัดเต้อร์หรือ hobby knife ตัดส่วนเกินออก บริเวรด้านที่ใช้ประกบเข้าหากัน
+11. ใช้คัดเต้อร์หรือ hobby knife ตัดแต่งส่วนเกินบริเวรด้านที่ใช้ประกบเข้าหากันออกให้เรียบร้อย
 
     <img src="https://i.imgur.com/twDXF8f.jpg" width="600"><br />
 
