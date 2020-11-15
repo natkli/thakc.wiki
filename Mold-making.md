@@ -4,7 +4,11 @@ Tutorial นี้สำหรับซิลิโคน **Mold Star 30**  แ�
 ## อุปกรณ์
 
 <img src="https://i.imgur.com/CP8nbEN.png" width="600"><br />
-
+1. ถังอัดแรงดัน : https://bit.ly/2H2lbRy
+2. Mold Star Silicon: https://bit.ly/38F95cC  
+3. ถุงมือ: https://bit.ly/38LniEI (Lazada)
+4. Z-butt mold: https://bit.ly/3ppS0JH
+5. ถ้วยผสม และไม้คน : https://bit.ly/32NHcv3 (Lazada)
 
 ## ขั้นตอน
 
