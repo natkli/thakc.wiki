@@ -10,6 +10,8 @@ Tutorial นี้สำหรับซิลิโคน **Mold Star 30**  แ�
 4. Z-butt mold: https://bit.ly/3ppS0JH
 5. ถ้วยผสม และไม้คน : https://bit.ly/32NHcv3 (Lazada)
 
+ซิลิโคนที่หาได้ในไทยแล้ว specs คล้ายกับ moldstar 20: https://bit.ly/38Lo2K0
+
 ## ขั้นตอน
 
 1. นำคีย์แคปใส่ลงไปบน Z-butt master base แล้วนำทั้ง master base และ Stem cavity ใส่ลงไปใน no hassel container
