@@ -7,7 +7,8 @@
 
 ## How to (ขั้นตอน)
 * Casting with pre-made mold (ขึ้นแคปด้วยพิมพ์สำเร็จรูป)
-* [Make a mold (ทำพิมพ์)](https://github.com/natkli/thakc/wiki/Mold-making)
+* [Make a mold (ทำพิมพ์ ฉบับภาษาไทยโดย THACK)](https://github.com/natkli/thakc/wiki/Mold-making)
+* [Z-butt tutorial (คลิปสอนการใช้ Z-butt mold system)](https://github.com/natkli/thakc/wiki/Mold-making)
 * Multishots casting
 * Petri Effect 
 * Swirl Effect
