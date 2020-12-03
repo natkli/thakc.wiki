@@ -13,7 +13,7 @@
 * Swirl Effect
 
 ## Video tutorial (คลิปวิดีโอ สอนทำ Artisan)
-* [Z-butttutorial (คลิปสอนการใช้ Z-butt mold system)](https://github.com/natkli/thakc/wiki/Mold-making)
+* [Z-butttutorial (คลิปสอนการใช้ Z-butt mold system)](https://github.com/natkli/thakc/wiki/Video-tutorials)
 
 ## Artisan Keycap Makers (รวมลิสนักปั้น Artisan จากทั่วโลก)
 * [Thai Artisan Makers (นักปั้นสัญชาติไทย)](https://github.com/natkli/thakc/wiki/Artisan-Keycap-Makers#thai-artisan-makers)
