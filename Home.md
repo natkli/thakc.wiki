@@ -8,10 +8,12 @@
 ## How to (ขั้นตอน)
 * Casting with pre-made mold (ขึ้นแคปด้วยพิมพ์สำเร็จรูป)
 * [Make a mold (ทำพิมพ์ ฉบับภาษาไทยโดย THACK)](https://github.com/natkli/thakc/wiki/Mold-making)
-* [Z-butt tutorial (คลิปสอนการใช้ Z-butt mold system)](https://github.com/natkli/thakc/wiki/Mold-making)
 * Multishots casting
 * Petri Effect 
 * Swirl Effect
+
+## Video tutorial (คลิปวิดีโอ สอนทำ Artisan)
+* [Z-butttutorial (คลิปสอนการใช้ Z-butt mold system)](https://github.com/natkli/thakc/wiki/Mold-making)
 
 ## Artisan Keycap Makers (รวมลิสนักปั้น Artisan จากทั่วโลก)
 * [Thai Artisan Makers (นักปั้นสัญชาติไทย)](https://github.com/natkli/thakc/wiki/Artisan-Keycap-Makers#thai-artisan-makers)
