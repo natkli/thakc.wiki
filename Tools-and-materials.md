@@ -7,7 +7,7 @@
 * พุ่กันหัวซิลิโคน https://bit.ly/2TScVXb, เหมาะสำหรับทำให้พื้นผิวเรียบ
 
 ### ดินปั้น (Sculpting Clay)
-* **Polymer Clay** (ดินปั้น Polymer): https://bit.ly/34Whxlq,  มีคุณสมบัติ ให้ดีเทล, ยืดหยุ่น,ไม่แห้ง,ไม่แตก สามารถอบในเตาอบให้แข็งแรง
+* **Polymer Clay** (ดินปั้น Polymer): https://bit.ly/34Whxlq,  มีคุณสมบัติ ให้ดีเทล, ยืดหยุ่น,ไม่แห้ง,ไม่แตก สามารถอบในเตาอบให้แข็งขึ้น
 
 ### ถ้วยผสมเรซิ่น และอุปกรณ์ (Resin cups and tools)
 * เซ็ทถ้วยผสมเรซิ่น: https://bit.ly/2ItYFSh , https://bit.ly/32NHcv3 (Lazada)
