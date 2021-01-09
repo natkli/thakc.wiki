@@ -5,7 +5,6 @@
 * [Silicone (ซิลิโคน)](https://github.com/natkli/thakc/wiki/Silicone)
 
 ## How to (ขั้นตอน)
-* Casting with pre-made mold (ขึ้นแคปด้วยพิมพ์สำเร็จรูป)
 * [Make a mold (ทำพิมพ์ ฉบับภาษาไทยโดย THACK)](https://github.com/natkli/thakc/wiki/Mold-making)
 
 ## Video tutorial (คลิปวิดีโอ สอนทำ Artisan)
