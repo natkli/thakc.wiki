@@ -6,6 +6,7 @@
 
 ## How to (ขั้นตอน)
 * [Make a mold (ทำพิมพ์ ฉบับภาษาไทยโดย THACK)](https://github.com/natkli/thakc/wiki/Mold-making)
+* [Resin casting(หล่อเรซิ่น)]: Comming soon.
 
 ## Video tutorial (คลิปวิดีโอ สอนทำ Artisan)
 * [Z-butttutorial (คลิปสอนการใช้ Z-butt mold system)](https://github.com/natkli/thakc/wiki/Video-tutorials)
