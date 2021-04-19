@@ -10,7 +10,7 @@ Tutorial นี้สำหรับซิลิโคน **Mold Star 30**  แ�
 4. Z-butt mold: https://bit.ly/3ppS0JH
 5. ถ้วยผสม และไม้คน : https://bit.ly/32NHcv3 (Lazada)
 
-ซิลิโคนที่หาได้ในไทยแล้ว specs คล้ายกับ moldstar 20: https://bit.ly/38Lo2K0
+ซิลิโคนที่หาได้ในไทยแล้ว specs คล้ายกับ moldstar 30: https://bit.ly/38Lo2K0
 
 ## ขั้นตอน
 
