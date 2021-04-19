@@ -1,6 +1,6 @@
 ### Zbutt: https://bit.ly/3mLngk2
 อุปกรณ์ในการทำพิมพ์ครบครัน สามรถทำ Production ready ได้เลย
-![zbutt mold-system](https://cdn.shopify.com/s/files/1/0031/2462/5478/products/IMG_0967_1024x1024.jpg?v=1594487285)
+![zbutt mold-system](https://cdn.shopify.com/s/files/1/0031/2462/5478/products/Square_940x.jpg?v=1612744328)
 
 ตัวอย่างการใช้: https://youtu.be/rdlRWE1EYJ4
 
