@@ -1,4 +1,5 @@
 ## Basics knowledge (สิ่งควรรู้ก่อนเริ่ม)
+* [Keycaps Profile (รูปแบบของคีย์แคป)](https://github.com/natkli/thakc/wiki/Keycaps-Profile)
 * [Mold systems (อุปกรณ์ช่วยทำพิมพ์)](https://github.com/natkli/thailand-artisan-keycaps-community/wiki/Mold-Systems)
 * [Tools and materials (วัสดุและอุปกรณ์)](https://github.com/natkli/thakc/wiki/Tools-and-materials)
 * [Resins (เรซิ่น)](https://github.com/natkli/TAKC/wiki/Resins)
