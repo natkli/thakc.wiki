@@ -12,3 +12,6 @@
 - Container นั้นจะปริ้นทั้งหมด 2 ชิ้นจะสามารถประกอบกันให้เป็นกล่อง เพื่อใส่MasterBaseหรือSculptingBaseลงในด้านใดด้านนึง ส่วนอีกด้านใส่ StemCavity เพื่อใช้ในการทำแม่พิมพ์ซิลิโคนซิลิโคน
 
 ![](https://scontent.fbkk5-6.fna.fbcdn.net/v/t1.15752-9/180033719_814574372799559_6140702564216918270_n.jpg?_nc_cat=101&ccb=1-3&_nc_sid=ae9488&_nc_ohc=wsc9ryEb6_YAX_KbYa1&_nc_ht=scontent.fbkk5-6.fna&oh=b40436415de4acd66042f733053d1edd&oe=60B9F83C)
+
+# วิธีการทำแม่พิมพ์ด้วย Z-butt 
+- [Make a mold (ทำพิมพ์ ฉบับภาษาไทยโดย THACK)](https://github.com/natkli/thakc/wiki/Mold-making)
