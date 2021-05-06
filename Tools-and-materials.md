@@ -40,5 +40,6 @@
 * AliExpress: https://bit.ly/3p3SOUu
 * Zbutt: https://bit.ly/34YDss8
 
-### ร้านขาย Silicone, Resin, Epoxy
+### ร้านขายอุปกรณ์งานฝีมือ (ดินปั้น, Silicone, Resin, อุปกรณ์งานปั้น ฯลฯ)
 * https://www.resinrungart.com/
+* https://resinsjthailand.com/
