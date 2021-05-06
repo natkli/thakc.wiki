@@ -19,7 +19,7 @@
 
 ***
 
-### L2K: https://bit.ly/3eqlJge
+### L2K https://bit.ly/3eqlJge
 เจ้านี้อุปกรณไม่ซับซ้อน มีเพียง Stem cavity (ชิ้นส่วนไว้ทำ Stem)
 ![L2K adapter](https://i.ytimg.com/vi/0eltmmHjUCA/maxresdefault.jpg)
 
@@ -37,7 +37,7 @@
 
 ***
 
-### Synth 3.1: https://bit.ly/3oWPbzp
+### Synth 3.1 https://bit.ly/3oWPbzp
 Molding system ไฮโซ เป็น CNC aluminum แข็งแรงทนทาน
 ![Synth 3.1 Mold system](https://cdn.shopify.com/s/files/1/0218/4886/products/IMG-0296-2_1024x1024.jpg?v=1540762084)
 
