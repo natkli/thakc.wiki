@@ -1,6 +1,6 @@
 ## Basics knowledge (สิ่งควรรู้ก่อนเริ่ม)
-* [Mold systems (อุปกรช่วยทำพิมพ์)](https://github.com/natkli/thailand-artisan-keycaps-community/wiki/Mold-Systems)
-* [Tools and materials (วัสดุ อุกรณ์)](https://github.com/natkli/thakc/wiki/Tools-and-materials)
+* [Mold systems (อุปกรณ์ช่วยทำพิมพ์)](https://github.com/natkli/thailand-artisan-keycaps-community/wiki/Mold-Systems)
+* [Tools and materials (วัสดุและอุปกรณ์)](https://github.com/natkli/thakc/wiki/Tools-and-materials)
 * [Resins (เรซิ่น)](https://github.com/natkli/TAKC/wiki/Resins)
 * [Silicone (ซิลิโคน)](https://github.com/natkli/thakc/wiki/Silicone)
 
