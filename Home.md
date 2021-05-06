@@ -1,7 +1,7 @@
 ## Basics knowledge (สิ่งควรรู้ก่อนเริ่ม)
 * [Keycaps Profile (โปรไฟล์ของคีย์แคป)](https://github.com/natkli/thakc/wiki/Keycaps-Profile)
 * [Mold systems (อุปกรณ์ช่วยทำพิมพ์)](https://github.com/natkli/thailand-artisan-keycaps-community/wiki/Mold-Systems)
-* [Z-Butt (ทำความรู้จักกับ Z-Butt)] (https://github.com/natkli/thakc/wiki/Z-Butt)
+* [Z-Butt (ทำความรู้จักกับ Z-Butt)](https://github.com/natkli/thakc/wiki/Z-Butt)
 * [Tools and materials (วัสดุและอุปกรณ์)](https://github.com/natkli/thakc/wiki/Tools-and-materials)
 * [Resins (เรซิ่น)](https://github.com/natkli/TAKC/wiki/Resins)
 * [Silicone (ซิลิโคน)](https://github.com/natkli/thakc/wiki/Silicone)
