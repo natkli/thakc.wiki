@@ -1,5 +1,5 @@
 ### Z-butt: https://bit.ly/3mLngk2
-อุปกรณ์ในการทำพิมพ์ครบครัน สามรถทำ Production ready ได้เลย
+อุปกรณ์ในการทำพิมพ์ครบครัน สามารถทำเป็นชิ้นงานได้เลย
 ![zbutt mold-system](https://cdn.shopify.com/s/files/1/0031/2462/5478/products/Square_940x.jpg?v=1612744328)
 
 ตัวอย่างการใช้: https://youtu.be/rdlRWE1EYJ4
