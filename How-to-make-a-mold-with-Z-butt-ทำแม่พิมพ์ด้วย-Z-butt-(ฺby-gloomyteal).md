@@ -1,5 +1,5 @@
 ### อุปกรณ์
-- **Z-butt mold system**
+- **Z-butt Mold system** https://github.com/natkli/thakc/wiki/Z-Butt
 - ยางซิลิโคนและตัวเร่ง https://bit.ly/3ueR8bM
 - ตาชั่งดิจิตอล https://bit.ly/3fcrbFF
 - คีย์แคปต้นแบบ
