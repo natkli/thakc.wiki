@@ -1,3 +1,5 @@
+# How to make a mold with Z-butt ทำแม่พิมพ์ด้วย Z-butt (ฺby gloomyteal)
+
 ### อุปกรณ์
 - **Z-butt Mold system** https://github.com/natkli/thakc/wiki/Z-Butt
 - ยางซิลิโคนและตัวเร่ง https://bit.ly/3ueR8bM
