@@ -16,3 +16,4 @@
 
 # วิธีการทำแม่พิมพ์ด้วย Z-butt 
 - [Make a mold (ทำพิมพ์ ฉบับภาษาไทยโดย THACK)](https://github.com/natkli/thakc/wiki/Mold-making)
+- [How to make a mold with Z-butt ทำแม่พิมพ์ด้วย Z-butt (ฺby gloomyteal)](https://github.com/natkli/thakc/wiki/How-to-make-a-mold-with-Z-butt-%E0%B8%97%E0%B8%B3%E0%B9%81%E0%B8%A1%E0%B9%88%E0%B8%9E%E0%B8%B4%E0%B8%A1%E0%B8%9E%E0%B9%8C%E0%B8%94%E0%B9%89%E0%B8%A7%E0%B8%A2-Z-butt-(%E0%B8%BABy-gloomyteal))
